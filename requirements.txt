@@ -1,7 +1,20 @@
 pandas
 numpy
-matplotlib
-seaborn
 scikit-learn
 xgboost
-jupyter
+matplotlib
+seaborn
+joblib
+
+# For MLOps & API
+mlflow
+fastapi
+uvicorn
+pydantic
+
+# For Testing
+pytest
+httpx
+
+# For Web UI 
+gradio
